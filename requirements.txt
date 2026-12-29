@@ -1,0 +1,20 @@
+beautifulsoup4
+requests
+playwright
+pandas
+openpyxl
+PyMuPDF
+pdfplumber
+olefile
+psutil
+customtkinter
+Pillow
+numpy
+matplotlib
+kiwipiepy
+wordcloud
+scikit-learn
+umap-learn
+sentence-transformers
+bertopic
+pywin32; sys_platform == "win32"
